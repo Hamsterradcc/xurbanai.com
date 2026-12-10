@@ -459,7 +459,8 @@
           "then": {
             "required": [
               "version",
-              "released"
+              "released",
+              "updated"
             ]
           }
         }
@@ -588,7 +589,8 @@
                     "type": "boolean"
                   },
                   "verified": {
-                    "type": "boolean"
+                    "type": "boolean",
+                    "description": "True only when the result was reproduced from the released artifacts. Only verified results are ranked; a result without this field is treated as unverified and listed unranked."
                   }
                 }
               }
