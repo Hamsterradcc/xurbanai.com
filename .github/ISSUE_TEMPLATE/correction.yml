@@ -1,4 +1,4 @@
-name: "Correct a entry or the standard"
+name: "Correct an entry or the standard"
 description: "Report an error in a published entry, a broken link, or a problem with the standard itself."
 title: "Correction: "
 labels: ["correction"]
